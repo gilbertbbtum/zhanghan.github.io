@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="张涵的个人网站 - 展示我的技能、项目和经历">
+    <title>张涵的个人网站</title>
+    <style>
+        /* 基本样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* 头部样式 */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* 导航栏 */
+        nav {
+            background-color: #2c3e50;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            justify-content: center;
+        }
+        
+        nav li {
+            padding: 0;
+        }
+        
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #3498db;
+        }
+        
+        /* 主要内容区域 */
+        main {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        /* 关于我部分 */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #ecf0f1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #3498db;
+            flex-shrink: 0;
+        }
+        
+        /* 技能部分 */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .skill {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .skill h3 {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        
+        /* 项目列表 */
+        .project {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .project:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .project h3 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .tag {
+            background-color: #ecf0f1;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        /* 联系方式 */
+        .contact-list {
+            list-style: none;
+        }
+        
+        .contact-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-list i {
+            margin-right: 10px;
+            color: #3498db;
+            font-style: normal;
+            font-weight: bold;
+        }
+        
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav a {
+                display: block;
+                text-align: center;
+            }
+            
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 网站头部 -->
+    <header>
+        <h1>张涵</h1>
+        <p class="subtitle">软件开发者 | 技术爱好者 | 终身学习者</p>
+        <p>欢迎访问我的个人网站！</p>
+    </header>
+    
+    <!-- 导航栏 -->
+    <nav>
+        <ul>
+            <li><a href="#about">关于我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#projects">项目</a></li>
+            <li><a href="#contact">联系我</a></li>
+        </ul>
+    </nav>
+    
+    <!-- 主要内容 -->
+    <main>
+        <!-- 左侧主要内容 -->
+        <div class="main-content">
+            <!-- 关于我部分 -->
+            <section id="about">
+                <h2>关于我</h2>
+                <div class="about-content">
+                    <div class="profile-img">张</div>
+                    <div class="about-text">
+                        <p>你好！我是张涵，一名软件开发者，对技术充满热情。我目前正在学习云计算、容器化和现代Web开发技术。</p>
+                        <p>我毕业于XX大学计算机科学专业，拥有扎实的编程基础和解决问题的能力。我喜欢学习新技术并将其应用到实际项目中。</p>
+                        <p>在我的空闲时间，我喜欢阅读技术博客、参加开发者社区活动，以及尝试新的编程框架和工具。</p>
+                        <p>这个网站是我使用GitHub Pages部署的第一个个人网站，展示我的技能、项目和经历。</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 项目部分 -->
+            <section id="projects">
+                <h2>项目展示</h2>
+                <div class="project">
+                    <h3>个人网站 (GitHub Pages)</h3>
+                    <p>使用HTML、CSS和GitHub Pages构建的响应式个人网站。展示了如何通过GitHub Pages部署静态网站。</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">GitHub Pages</span>
+                        <span class="tag">响应式设计</span>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <h3>云原生应用部署</h3>
+                    <p>使用Docker和Kubernetes部署的云原生应用。包括容器化、服务发现和自动扩缩容功能。</p>
+                    <div class="project-tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">Kubernetes</span>
+                        <span class="tag">云原生</span>
+                        <span class="tag">DevOps</span>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <h3>任务管理应用</h3>
+                    <p>使用React和Node.js构建的全栈任务管理应用。支持用户认证、任务创建、编辑和分类功能。</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">REST API</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- 右侧侧边栏 -->
+        <div class="sidebar">
+            <!-- 技能部分 -->
+            <section id="skills">
+                <h2>技术技能</h2>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <h3>前端开发</h3>
+                        <p>HTML5, CSS3, JavaScript, React</p>
+                    </div>
+                    <div class="skill">
+                        <h3>后端开发</h3>
+                        <p>Node.js, Python, Java, REST API</p>
+                    </div>
+                    <div class="skill">
+                        <h3>数据库</h3>
+                        <p>MySQL, MongoDB, Redis</p>
+                    </div>
+                    <div class="skill">
+                        <h3>云与容器</h3>
+                        <p>Docker, Kubernetes, AWS, GitHub Pages</p>
+                    </div>
+                    <div class="skill">
+                        <h3>开发工具</h3>
+                        <p>Git, VS Code, Postman, Linux</p>
+                    </div>
+                    <div class="skill">
+                        <h3>其他技能</h3>
+                        <p>敏捷开发, 团队协作, 问题解决</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 联系部分 -->
+            <section id="contact">
+                <h2>联系我</h2>
+                <ul class="contact-list">
+                    <li><i>邮箱:</i> zhanghan@example.com</li>
+                    <li><i>GitHub:</i> <a href="https://github.com/zhanghan" target="_blank">github.com/zhanghan</a></li>
+                    <li><i>LinkedIn:</i> <a href="#" target="_blank">linkedin.com/in/zhanghan</a></li>
+                    <li><i>地址:</i> 中国，北京</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    
+    <!-- 网站底部 -->
+    <footer>
+        <p>© 2023 张涵的个人网站. 使用GitHub Pages部署.</p>
+        <p>网站地址: <a href="https://zhanghan.github.io" style="color: #3498db;">https://zhanghan.github.io</a></p>
+    </footer>
+    
+    <!-- 简单的JavaScript交互 -->
+    <script>
+        // 平滑滚动到锚点
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // 添加当前年份
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElement = document.querySelector('footer p:first-child');
+            if (yearElement) {
+                const currentYear = new Date().getFullYear();
+                yearElement.textContent = yearElement.textContent.replace('2023', currentYear);
+            }
+        });
+    </script>
+</body>
+</html>
